@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "ZenTab",
+  "version": "2.0",
+  "description": "Your focused and personalized new tab.",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": [
+    "search",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://suggestqueries.google.com/*",
+    "https://duckduckgo.com/ac/*",
+    "https://api.bing.com/osjson.aspx*"
+  ]
+}
