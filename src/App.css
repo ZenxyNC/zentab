@@ -20,6 +20,7 @@
   --spacing-has-heading: 24px 28px 28px 28px;
 
   --shadow-default: 0px 0px 64px 1px rgba(0, 0, 0, 0.6);
+  --shadow-danger: 0px 0px 40px 1px rgba(255, 57, 61, 0.6);
 }
 
 @utility transition-default {

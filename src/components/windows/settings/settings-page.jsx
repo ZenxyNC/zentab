@@ -162,7 +162,7 @@ export default function SettingsPage({ advancedVisuals, settings, setSettings })
   }
 
   return (
-    <div className={`w-dvw h-dvh fixed top-0 left-0 bg-black/40 transition-window flex items-center backdrop-blur-window justify-center ${isOpen ? 'z-60 opacity-100' : '-z-1 pointer-events-none! opacity-0'}`}>
+    <div className={`w-dvw h-dvh fixed top-0 left-0 bg-black/40 transition-window flex items-center justify-center ${isOpen ? advancedVisuals ? 'backdrop-blur-window z-60 opacity-100' : 'backdrop-blur-lg z-60 opacity-100' : '-z-1 pointer-events-none! opacity-0'}`}>
       <div
         className={`w-[calc(100%-80px)] max-w-180 h-max flex flex-col gap-6 p-has-heading transition-window bg-primary/60 rounded-outer smooth-radius outline-1 outline-border -outline-offset-2 shadow-default ${isOpen ? 'scale-100 opacity-100' : advancedVisuals ? 'scale-70 opacity-0 blur-default' : 'scale-75 opacity-0'}`}
         ref={clickOutsideRef}
